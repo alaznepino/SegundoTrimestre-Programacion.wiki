@@ -1,5 +1,3 @@
-# Tema 3 - Práctica 1: Arrays Unidimensionales y Bidimensionales
-
 Documentación y explicación sencilla de los ejercicios realizados en clase sobre vectores (1D), matrices (2D) y arrays multidimensionales.
 
 ---
